@@ -9,9 +9,9 @@
 <br>
 
 <div align="center">
-  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=FFDE57&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=FFDE57"></a>
-  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=A8B9CC&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=A8B9CC"></a>
-  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396&style=for-the-badge&logo=openjdk&logoColor=F89820&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396&style=for-the-badge&logo=openjdk&logoColor=F89820"></a>
+  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=white&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=white"></a>
+  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=white&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=white"></a>
+  <a href="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396&style=for-the-badge&logo=openjdk&logoColor=white&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396&style=for-the-badge&logo=openjdk&logoColor=white"></a>
   <a href="https://ghstats.0720xxz.com/x/badge?label=&message=C%23&color=512BD4&style=for-the-badge&logo=dotnet&logoColor=white&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=C%23&color=512BD4&style=for-the-badge&logo=dotnet&logoColor=white"></a>
   <a href="https://ghstats.0720xxz.com/x/badge?label=&message=PowerShell&color=5391FE&style=for-the-badge&logo=powershell&logoColor=white&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=PowerShell&color=5391FE&style=for-the-badge&logo=powershell&logoColor=white"></a>
   <a href="https://ghstats.0720xxz.com/x/badge?label=&message=JavaScript&color=F7DF1E&style=for-the-badge&logo=javascript&logoColor=black&view=1"><img src="https://ghstats.0720xxz.com/x/badge?label=&message=JavaScript&color=F7DF1E&style=for-the-badge&logo=javascript&logoColor=black"></a>
