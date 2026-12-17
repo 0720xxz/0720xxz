@@ -44,5 +44,5 @@
 </div>
 
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/visits?key=profile" alt="visitors">
+  <img src="https://ghstats.0720xxz.com/x/vtyping?size=24&width=420&height=52&v=1" alt="visitors">
 </div>
