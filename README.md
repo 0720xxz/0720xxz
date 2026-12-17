@@ -20,7 +20,7 @@
 ---
 
 <div align="center">
-  <a href="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=2&view=1"><img src="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=2" alt="GitHub Contributions Graph"></a>
+  <a href="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=3&view=1"><img src="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=3" alt="GitHub Contributions Graph"></a>
 </div>
 
 ---
@@ -41,6 +41,7 @@
   <a href="https://njtd.group">
     <img src="https://ghstats.0720xxz.com/x/badge?label=&message=njtd.group&color=3B82F6&style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
+  <br>
   <a href="mailto:nz@0720xxz.com">
     <img src="https://ghstats.0720xxz.com/x/badge?label=&message=nz%400720xxz.com&color=EA4335&style=for-the-badge&logo=gmail&logoColor=white">
   </a>
