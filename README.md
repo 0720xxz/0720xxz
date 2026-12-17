@@ -8,9 +8,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=94a3b8&v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=475569&v=3" />
-    <img src="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=94a3b8&v=3" alt="南京唐队技术 / QCLB 清朝老兵服务器所有者" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=38bdf8&v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=0284c7&v=4" />
+    <img src="https://ghstats.0720xxz.com/x/marquee?text=%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%E6%8A%80%E6%9C%AF%20%2F%20QCLB%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%89%80%E6%9C%89%E8%80%85%20%20%C2%B7%20%20&width=560&size=14&speed=18&color=38bdf8&v=4" alt="南京唐队技术 / QCLB 清朝老兵服务器所有者" />
   </picture>
 </div>
 
@@ -35,9 +35,9 @@
 <!-- 模块 2：摄影级深空银河主面板 + 半透明玻璃统计卡（每 12 小时合成一次） -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=light&v=7" />
-    <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=7" alt="0720xxz dashboard" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=light&v=8" />
+    <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=8" alt="0720xxz dashboard" width="100%" />
   </picture>
 </div>
 
