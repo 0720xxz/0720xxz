@@ -1,33 +1,53 @@
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=3B82F6&center=true&width=420&height=76&v=6" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=2600&pause=2000&rainbow=0&color=FFFFFF&center=true&width=440&height=84&v=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=2600&pause=2000&rainbow=0&color=1F2328&center=true&width=440&height=84&v=8" />
+    <img src="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=2600&pause=2000&rainbow=0&color=FFFFFF&center=true&width=440&height=84&v=8" alt="0720xxz" />
+  </picture>
 </div>
 
 <div align="center">
-  <i>南京唐队 / QCLB 清朝老兵服务器 · 自己动手写点东西</i>
-</div>
-
-<div align="center">
-  <img src="https://ghstats.0720xxz.com/x/marquee?text=NJTD%20%C2%B7%20QCLB%20%C2%B7%20%E5%8D%97%E4%BA%AC%E5%94%90%E9%98%9F%20%C2%B7%20%E6%B8%85%E6%9C%9D%E8%80%81%E5%85%B5%E6%9C%8D%E5%8A%A1%E5%99%A8%20%C2%B7%20CS2%20%C2%B7%20CODM%20%C2%B7%20%E4%B8%89%E8%A7%92%E6%B4%B2%20%C2%B7%20&width=420&size=14&speed=16&v=1" alt="marquee">
+  <sub><i>南京唐队 / QCLB 清朝老兵服务器 · 自己动手写点东西</i></sub>
 </div>
 
 <br>
 
-<!-- 主面板：极光底 + 6 个语言徽章 + 热力图 + 语言卡 + 统计卡，服务端每 12 小时合成一次 -->
+<!-- 模块 1：6 行同步滚动 ASCII 0720XXZ 跑马灯 -->
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&v=1" alt="0720xxz dashboard" width="100%">
+  <img src="https://ghstats.0720xxz.com/x/ascii?text=0720XXZ&width=900&size=13&speed=14&v=1" alt="0720XXZ ASCII Marquee" width="100%" />
 </div>
 
-<!-- 访客计数器：独立一张，Cache-Control 60 秒 -->
+<!-- 模块 2：深空银河主面板（每 12 小时合成一次） -->
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/vnum?v=1" alt="visitors">
+  <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&v=4" alt="0720xxz dashboard" width="100%" />
 </div>
 
+<!-- 模块 3：访客趋势折线图（只读不重复计数，每 1 分钟更新） -->
 <div align="center">
+  <img src="https://ghstats.0720xxz.com/x/vchart?days=14&v=2" alt="访客趋势" width="100%" />
+</div>
+
+<!-- 模块 4：宿主机仪表盘（CPU / 内存 / 磁盘 / 网络，带错峰入场扫弧动效，每 1 分钟更新） -->
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/monitor?v=1" alt="宿主机监控仪表盘" width="100%" />
+</div>
+
+<!-- 模块 5：网站与服务在线状态（横向独立卡片，带入场与呼吸脉冲动效，每 1 分钟更新） -->
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/sites?v=1" alt="网站与服务状态" width="100%" />
+</div>
+
+<br>
+
+<!-- 模块 6：全局共用访客计数（所有项目 README 共用同一个 total，每 1 分钟刷新） + 联系方式 -->
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/vnum?repo=profile&v=4" alt="访客" />
+  &nbsp;
   <a href="https://njtd.group">
-    <img src="https://img.shields.io/badge/Website-njtd.group-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white">
+    <img src="https://img.shields.io/badge/网站-njtd.group-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="网站" />
   </a>
-  <br>
+  &nbsp;
   <a href="mailto:nz@0720xxz.com">
-    <img src="https://img.shields.io/badge/Email-nz@0720xxz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/邮箱-nz@0720xxz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="邮箱" />
   </a>
 </div>
