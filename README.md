@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://ghstats.0720xxz.com/x/aurora?width=880&height=140&v=1" alt="aurora">
+</div>
+
+<div align="center">
   <img src="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=3B82F6&center=true&width=420&height=76&aurora=1&v=6" alt="Typing SVG" />
 </div>
 
@@ -21,25 +25,37 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 </div>
 
----
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/aurora?width=880&height=22&v=1" alt="aurora">
+</div>
+
 
 <div align="center">
   <img src="https://ghchart.rshah.org/0720xxz" alt="GitHub Contributions Graph">
 </div>
 
----
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/aurora?width=880&height=22&v=1" alt="aurora">
+</div>
+
 
 <div align="center">
   <img src="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true&v=2" alt="Top Langs">
 </div>
 
----
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/aurora?width=880&height=22&v=1" alt="aurora">
+</div>
+
 
 <div align="center">
   <img src="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs&v=2" alt="GitHub Stats">
 </div>
 
----
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/aurora?width=880&height=22&v=1" alt="aurora">
+</div>
+
 
 <div align="center">
   <a href="https://njtd.group">
@@ -49,4 +65,8 @@
   <a href="mailto:nz@0720xxz.com">
     <img src="https://img.shields.io/badge/Email-nz@0720xxz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
+</div>
+
+<div align="center">
+  <img src="https://ghstats.0720xxz.com/x/visits?key=profile" alt="visitors">
 </div>
