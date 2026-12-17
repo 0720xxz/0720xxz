@@ -9,12 +9,12 @@
 <br>
 
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=C%23&color=512BD4">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=PowerShell&color=5391FE">
-  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=JavaScript&color=323330">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=white">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=Java&color=007396&style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=C%23&color=512BD4&style=for-the-badge&logo=dotnet&logoColor=white">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=PowerShell&color=5391FE&style=for-the-badge&logo=powershell&logoColor=white">
+  <img src="https://ghstats.0720xxz.com/x/badge?label=&message=JavaScript&color=F7DF1E&style=for-the-badge&logo=javascript&logoColor=black">
 </div>
 
 ---
@@ -39,9 +39,9 @@
 
 <div align="center">
   <a href="https://njtd.group">
-    <img src="https://ghstats.0720xxz.com/x/badge?label=&message=njtd.group&color=3B82F6">
+    <img src="https://ghstats.0720xxz.com/x/badge?label=&message=njtd.group&color=3B82F6&style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
   <a href="mailto:nz@0720xxz.com">
-    <img src="https://ghstats.0720xxz.com/x/badge?label=&message=nz%400720xxz.com&color=EA4335">
+    <img src="https://ghstats.0720xxz.com/x/badge?label=&message=nz%400720xxz.com&color=EA4335&style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </div>
