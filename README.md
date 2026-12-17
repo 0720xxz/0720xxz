@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=3B82F6&center=true&width=420&height=76" alt="Typing SVG" />
+  <img src="https://ghstats.0720xxz.com/x/typing?lines=0720xxz%3BNJTD%20%C2%B7%20QCLB&font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=3B82F6&center=true&width=420&height=76&v=5" alt="Typing SVG" />
 </div>
 
 <div align="center">
