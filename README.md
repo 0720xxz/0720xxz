@@ -12,25 +12,14 @@
 
 <br>
 
+<!-- 主面板：极光底 + 6 个语言徽章 + 热力图 + 语言卡 + 统计卡，服务端每 12 小时合成一次 -->
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&v=1" alt="0720xxz dashboard" width="100%">
 </div>
 
+<!-- 访客计数器：独立一张，Cache-Control 60 秒 -->
 <div align="center">
-  <img src="https://ghchart.rshah.org/0720xxz" alt="GitHub Contributions Graph">
-</div>
-
-<div align="center">
-  <img src="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true&v=2" alt="Top Langs">
-</div>
-
-<div align="center">
-  <img src="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs&v=2" alt="GitHub Stats">
+  <img src="https://ghstats.0720xxz.com/x/vnum?v=1" alt="visitors">
 </div>
 
 <div align="center">
@@ -41,8 +30,4 @@
   <a href="mailto:nz@0720xxz.com">
     <img src="https://img.shields.io/badge/Email-nz@0720xxz.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-</div>
-
-<div align="center">
-  <img src="https://ghstats.0720xxz.com/x/vtyping?size=24&width=420&height=52&v=1" alt="visitors">
 </div>
