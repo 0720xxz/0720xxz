@@ -26,13 +26,13 @@
 ---
 
 <div align="center">
-  <a href="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true&view=1"><img src="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true" alt="Top Langs"></a>
+  <a href="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true&v=2&view=1"><img src="https://ghstats.0720xxz.com/api/top-langs?username=0720xxz&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true&v=2" alt="Top Langs"></a>
 </div>
 
 ---
 
 <div align="center">
-  <a href="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs&view=1"><img src="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs" alt="GitHub Stats"></a>
+  <a href="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs&v=2&view=1"><img src="https://ghstats.0720xxz.com/api?username=0720xxz&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs&v=2" alt="GitHub Stats"></a>
 </div>
 
 ---
