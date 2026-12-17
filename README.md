@@ -35,9 +35,9 @@
 <!-- 模块 2：摄影级深空银河主面板 + 半透明玻璃统计卡（每 12 小时合成一次） -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=light&v=8" />
-    <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=8" alt="0720xxz dashboard" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=light&v=9" />
+    <img src="https://ghstats.0720xxz.com/x/dashboard?username=0720xxz&theme=dark&v=9" alt="0720xxz dashboard" width="100%" />
   </picture>
 </div>
 
