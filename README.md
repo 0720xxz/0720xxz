@@ -20,7 +20,7 @@
 ---
 
 <div align="center">
-  <a href="https://ghstats.0720xxz.com/x/chart?username=0720xxz&view=1"><img src="https://ghstats.0720xxz.com/x/chart?username=0720xxz" alt="GitHub Contributions Graph"></a>
+  <a href="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=2&view=1"><img src="https://ghstats.0720xxz.com/x/chart?username=0720xxz&v=2" alt="GitHub Contributions Graph"></a>
 </div>
 
 ---
